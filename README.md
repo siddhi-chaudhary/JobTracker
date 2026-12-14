@@ -126,20 +126,6 @@ This approach helps maintain consistency across different parts of the applicati
 
 ---
 
-## Screenshots
-
-Screenshots of the running application will help demonstrate its interface and functionality.
-
-| Screenshot | Description |
-|---|---|
-| Dashboard | Application overview and analytics |
-| Applications | Job application management |
-| Interviews | Interview rounds and scheduling |
-| Calendar | Upcoming interviews and reminders |
-| Email Activity | Gmail synchronization and detected emails |
-| Settings | Account, security, and integration settings |
-
----
 
 ## Getting Started
 
