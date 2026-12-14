@@ -1,0 +1,1 @@
+See ER_DIAGRAM.md. Ownership: every table except `users` has `user_id` with `ON DELETE CASCADE`. Detection→application and interview→detection links use `ON DELETE SET NULL` so deleting imported email data never deletes applications or interviews.

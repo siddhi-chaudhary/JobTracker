@@ -1,0 +1,1 @@
+package com.google.zxing.qrcode; import com.google.zxing.*; import com.google.zxing.common.BitMatrix; public class QRCodeWriter { public BitMatrix encode(String s, BarcodeFormat f, int w, int h) { return new BitMatrix(); } }

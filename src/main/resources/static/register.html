@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create account · JobTracker</title><link rel="stylesheet" href="/css/style.css"></head>
+<body data-page="register" data-public="1">
+<div class="authwrap"><main class="authcard"><div class="brand" style="color:#0f2547;padding:0 0 1rem">Job<span>Tracker</span></div><h1>Create your account</h1><p class="muted">Track every application in one place.</p><div id="msg"></div>
+<form id="register" novalidate><label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" required maxlength="120">
+<label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required>
+<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="new-password" required minlength="10"><div class="muted small">At least 10 characters with a letter and a number.</div>
+<label for="confirmPassword">Confirm password</label><input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" required>
+<button class="mt" type="submit">Create account</button></form><p class="muted small mt">Already registered? <a href="/login.html">Sign in</a></p></main></div>
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body></html>
